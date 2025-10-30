@@ -804,10 +804,10 @@ const HomeAskAIScreen: React.FC<HomeAskAIScreenProps> = ({ onLogout }) => {
                                 onClick={handleSubmit}
                                 className="flex items-center gap-1.5 px-3 py-1.5 text-sm font-bold text-[#64748b] rounded-xl transition-all duration-300 ease-in-out bg-blue-300/80 shadow-sm border border-blue-500/20 disabled:opacity-50 disabled:cursor-not-allowed disabled:scale-100 transform hover:scale-102 active:scale-95"
                                 disabled={!query.trim() || isSending}
-                                aria-label="Send message"
+                                aria-label="Ask message"
                               >
                                 <FiArrowUp size={15} />
-                                <span>Send</span>
+                                <span>Ask</span>
                               </button>
                             </div>
                           </div>

@@ -182,15 +182,19 @@ export function RightChatColumn({
                 onChange={(e) => setCurrentQuestion(e.target.value)}
                 className="pr-10 focus-ring"
               />
+
               <Button
                 type="submit"
                 size="sm"
                 variant="ghost"
-                className="absolute right-1 top-1/2 transform -translate-y-1/2 p-2 focus-ring"
+                aria-label="Ask question"
+                className="absolute right-1 top-1/2 transform -translate-y-1/2 p-2 flex items-center gap-2 focus-ring"
                 disabled={!currentQuestion.trim()}
               >
                 <Send className="w-4 h-4" />
+                <span>Ask</span>
               </Button>
+
             </div>
             <div className="flex items-center gap-2 text-xs text-text-secondary">
               <Sparkles className="w-3 h-3" />
